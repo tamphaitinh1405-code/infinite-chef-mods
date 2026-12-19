@@ -1,128 +1,127 @@
-// Custom Kitchen Mod for Infinite Chef
-// Includes: Lemongrass (Sả), Curry Powder (Bột cà ri), White Chocolate (Chocolate trắng),
-// Fish Sauce (Nước mắm), Rice Paper (Bánh tráng), Pho Noodles (Bánh phở)
 
-ingredients.lemongrass = {
-    color: "#9db35b",
-    type: "spice",
-    keywords: ["sa", "xa", "herb", "vietnam", "vietnamese", "lemongrass"],
-    reactions: {
-        water: { set1: "lemongrass_broth", tempMin: 80 },
-        beer: { set2: "aromatic_beer", tempMin: 75 },
-        crab: { set2: "steamed_crab", tempMin: 85 }
-    }
-};
+// VIETNAM INGREDIENTS PACK
+// Ingredients only - No finished dishes
 
-ingredients.curry_powder = {
-    color: "#d4941a",
-    type: "spice",
-    keywords: ["bot ca ri", "ca ri", "curry", "spice", "powder"],
-    reactions: {
-        water: { set1: "curry_broth", tempMin: 75 },
-        milk: { set1: "curry_sauce", tempMin: 70 },
-        coconut_milk: { set1: "curry_sauce", tempMin: 70 }
-    }
-};
+addIngredient("curry_powder", {
+    color: "#D99A24",
+    type: "powder",
+    group: "spice",
+    keywords: "curry, bot_ca_ri, vietnamese_curry"
+});
 
-ingredients.white_chocolate = {
-    color: "#f5ebd6",
-    type: "sweet",
-    keywords: ["chocolate trang", "socola trang", "white chocolate", "chocolate", "sweet"],
-    reactions: {
-        milk: { set1: "white_hot_chocolate", tempMin: 60 },
-        cream: { set1: "white_chocolate_ganache", tempMin: 55 }
-    },
-    meltingPoint: 32,
-    melted: "melted_white_chocolate"
-};
+addIngredient("lemongrass", {
+    color: "#A5B96A",
+    type: "herb",
+    keywords: "sa, citronella, lemongrass_stalk"
+});
 
-ingredients.melted_white_chocolate = {
-    color: "#ede0c4",
-    type: "liquid",
-    hidden: true,
-    keywords: ["melted chocolate", "white chocolate"]
-};
+addIngredient("fish_sauce", {
+    color: "#80502D",
+    type: "sauce",
+    group: "sauce",
+    keywords: "nuoc_mam, mam"
+});
 
-ingredients.white_hot_chocolate = {
-    color: "#f2e7d0",
-    type: "liquid",
-    hidden: true,
-    keywords: ["hot chocolate", "drink", "sweet"]
-};
+addIngredient("shrimp_paste", {
+    color: "#805044",
+    type: "sauce",
+    keywords: "mam_tom, fermented_shrimp"
+});
 
-ingredients.white_chocolate_ganache = {
-    color: "#f7efdc",
-    type: "liquid",
-    hidden: true,
-    keywords: ["ganache", "cream", "dessert"]
-};
+addIngredient("rau_ram", {
+    color: "#347B39",
+    type: "herb",
+    keywords: "vietnamese_coriander, laksa_leaf"
+});
 
-ingredients.curry_broth = {
-    color: "#c97d10",
-    type: "liquid",
-    hidden: true,
-    keywords: ["curry", "soup", "broth"]
-};
+addIngredient("perilla_leaf", {
+    color: "#65505D",
+    type: "herb",
+    keywords: "tia_to, shiso"
+});
 
-ingredients.curry_sauce = {
-    color: "#d9911e",
-    type: "liquid",
-    hidden: true,
-    keywords: ["curry", "sauce", "ca ri"]
-};
+addIngredient("sawtooth_coriander", {
+    color: "#397A35",
+    type: "herb",
+    keywords: "ngo_gai, culantro"
+});
 
-ingredients.lemongrass_broth = {
-    color: "#b8c77b",
-    type: "liquid",
-    hidden: true,
-    keywords: ["broth", "nuoc sa", "lemongrass"]
-};
+addIngredient("makrut_lime_leaf", {
+    color: "#477D37",
+    type: "herb",
+    keywords: "la_chanh, kaffir_lime_leaf"
+});
 
-ingredients.aromatic_beer = {
-    color: "#d9a036",
-    type: "liquid",
-    hidden: true,
-    keywords: ["beer", "bia sa", "steamed"]
-};
+addIngredient("galangal", {
+    color: "#C49A65",
+    type: "root_vegetable",
+    keywords: "riềng, rieng"
+});
 
-ingredients.fish_sauce = {
-    color: "#7a3b10",
-    type: "liquid",
-    keywords: ["nuoc mam", "sauce", "vietnam", "umami"],
-    reactions: {
-        lime_juice: { set1: "nuoc_cham" },
-        chili: { set1: "spicy_fish_sauce" }
-    }
-};
-
-ingredients.rice_paper = {
-    color: "#f2efe9",
+addIngredient("rice_paper", {
+    color: "#E8D9B8",
     type: "wrap",
-    keywords: ["banh trang", "spring roll", "vietnam"],
-    reactions: {
-        water: { set1: "wet_rice_paper" }
-    }
-};
+    keywords: "banh_trang, rice_sheet"
+});
 
-ingredients.pho_noodles = {
-    color: "#f7f4eb",
-    type: "noodle",
-    keywords: ["pho", "banh pho", "rice noodle", "vietnam"],
-    reactions: {
-        broth: { set1: "pho_bowl", tempMin: 85 }
-    }
-};
+addIngredient("banana_blossom", {
+    color: "#873C45",
+    type: "vegetable",
+    keywords: "hoa_chuoi"
+});
 
-ingredients.nuoc_cham = {
-    color: "#b85d19",
-    type: "liquid",
-    hidden: true,
-    keywords: ["dipping sauce", "nuoc cham", "vietnam"]
-};
+addIngredient("lotus_root", {
+    color: "#D8C5A5",
+    type: "root_vegetable",
+    keywords: "cu_sen"
+});
 
-ingredients.pho_bowl = {
-    color: "#c9975b",
-    type: "dish",
-    hidden: true,
-    keywords: ["pho", "soup", "vietnam"]
-};
+addIngredient("lotus_seed", {
+    color: "#E8D8B5",
+    type: "seed",
+    keywords: "hat_sen"
+});
+
+addIngredient("annatto_seed", {
+    color: "#B83B16",
+    type: "seed",
+    keywords: "hat_dieu_mau"
+});
+
+addIngredient("roasted_rice_powder", {
+    color: "#B98B52",
+    type: "powder",
+    keywords: "thinh_gao, roasted_rice"
+});
+
+addIngredient("tamarind_pulp", {
+    color: "#70432E",
+    type: "paste",
+    keywords: "me, tamarind"
+});
+
+addIngredient("dried_shrimp", {
+    color: "#C66B43",
+    type: "shrimp",
+    keywords: "tom_kho"
+});
+
+addIngredient("black_sesame", {
+    color: "#282525",
+    type: "seed",
+    keywords: "me_den"
+});
+
+addIngredient("pandan_leaf", {
+    color: "#26733A",
+    type: "herb",
+    keywords: "la_dua"
+});
+
+addIngredient("fermented_rice", {
+    color: "#E5D6AD",
+    type: "rice",
+    keywords: "com_ruou, nep_len_men"
+});
+
+console.log("Vietnam Ingredients Pack loaded!");
